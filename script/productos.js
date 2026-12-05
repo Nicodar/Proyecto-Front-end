@@ -1,10 +1,10 @@
 
 
-const API_LINK = 'https://6b121f23346a7b14ea74aa78.mockapi.io/api/v1/articles';
+const API_LINK_ARTICLES = 'https://6b121f23346a7b14ea74aa78.mockapi.io/api/v1/articles';
 
 let productos = [];
 
-fetch(API_LINK)
+fetch(API_LINK_ARTICLES)
     .then(response => response.json())
     .then(datos => {
         productos = datos;
