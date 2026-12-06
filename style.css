@@ -16,8 +16,10 @@ header {
     justify-content: space-between;
     padding: 2rem;
     background-color: black;
+    position: sticky;
+    top: 0;
+    z-index: 99;
 }
-
 header img {
     max-width: 100%;
     display: block;
@@ -44,6 +46,10 @@ header img {
 /* MENU HAMBURGUESA */
 
 @media screen and (max-width: 768px) {
+    
+    header {
+        position: static;
+    }
 
     .abrir-menu,
     .cerrar-menu {
