@@ -11,44 +11,31 @@
 </head>
 <body>
 
-    <!--Header de escritorio-->
-    <header class="header-desktop">
-        <nav class="navbar">
-            
-            <a href="../index.html"><img src="../images/logo.png" alt="logotipo NP" width="170"></a>
-            
-            <ul>
-                    
+    <header>
+        <a href="./index.html">
+            <img src="../images/logo.png" alt="Logotipo NP" width="170">
+        </a>
+
+        <button id="abrir" class="abrir-menu">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <nav class="nav" id="nav">
+            <button class="cerrar-menu" id="cerrar">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <ul class="nav-list">
                 <li><a href="../index.html">Inicio</a></li>
-
-                <li><a href="./productos.html">Productos</a></li>
-
-                <li><a href="">Contacto</a></li>
-
-                <li><a href="./carrito.html"><i class="fa-solid fa-cart-shopping"></i></a></li>
-                        
+                <li><a href="../pages/productos.html">Productos</a></li>
+                <li><a href="#">Contacto</a></li>
+                <li>
+                    <a href="../pages/carrito.html">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                    </a>
+                </li>
             </ul>
-
         </nav>
-
-    </header>
-
-        <!-- Header para celulares -->
-    <header class="header-mobile">
-
-        <input type="checkbox" id="menu-toggle">
-
-        <label for="menu-toggle" class="menu-icon"><i class="fa-solid fa-bars"></i></label>
-
-        <nav class="mobile-nav">
-            <a href="../index.html">Inicio</a>
-            <a href="./productos.html">Productos</a>
-            <a href="#">Contacto</a>
-        </nav>
-
-        <a href="../index.html" class="logo"><img src="../images/logo.png" alt="Logotipo NP" width="150px"></a>
-
-        <a href="./contacto.html" class="menu-icon"><i class="fa-solid fa-cart-shopping"></i></a>
     </header>
 
     <main>
@@ -149,6 +136,6 @@
             <p>Copyright © 2026 Diseñado y desarrollado por Nicolas Pagano</p>
         </div>
     </footer>
-
+    <script src="../script.js"></script>
 </body>
 </html>

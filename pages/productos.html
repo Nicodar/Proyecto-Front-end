@@ -10,91 +10,35 @@
     <title>Productos</title>
 </head>
 <body>
-    <header class="header-desktop">
-        <nav class="navbar">
-            
-            <a href="../index.html"><img src="../images/logo.png" alt="logotipo NP" width="170"></a>
-            
-            <ul>
-                    
+    <header>
+
+        <a href="./index.html">
+            <img src="../images/logo.png" alt="Logotipo NP" width="170">
+        </a>
+
+        <button id="abrir" class="abrir-menu">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <nav class="nav" id="nav">
+            <button class="cerrar-menu" id="cerrar">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <ul class="nav-list">
                 <li><a href="../index.html">Inicio</a></li>
-
-                <li><a href="">Productos</a></li>
-
+                <li><a href="#">Productos</a></li>
                 <li><a href="../pages/contacto.html">Contacto</a></li>
-
-                <li><a href="../pages/carrito.html"><i class="fa-solid fa-cart-shopping"></i></a></li>
-                        
+                <li>
+                    <a href="../pages/carrito.html">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                    </a>
+                </li>
             </ul>
-            
         </nav>
 
     </header>
 
-        <!-- Header para celulares -->
-
-    <header class="header-mobile">
-
-        <input type="checkbox" id="menu-toggle">
-
-        <label for="menu-toggle" class="menu-icon"><i class="fa-solid fa-bars"></i></label>
-
-        <nav class="mobile-nav">
-            <a href="../index.html">Inicio</a>
-            <a href="#">Productos</a>
-            <a href="../pages/contacto.html">Contacto</a>
-        </nav>
-
-        <a href="../index.html" class="logo"><img src="../images/logo.png" alt="Logotipo NP" width="150px"></a>
-
-        <a href="../pages/carrito.html" class="menu-icon"><i class="fa-solid fa-cart-shopping"></i></a>
-    </header>
-
-
-<!--
-    <main>
-        <div class="general-container-productos">
-            <div class="card">
-                <img src="../images/product1.jpg" alt="Producto 1, zapatillas" class="card-img">
-                <div class="card-container">
-                    <h2 class="card-title">Product #1</h2>
-                    <p class="card-paragraph">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Perspiciatis odit ducimus reiciendis ipsum temporibus impedit neque eum error deserunt? Magnam.</p>
-                    <a href="" class="card-button">Agregar al carrito.</a>
-                </div>
-            </div>
-
-            <div class="card">
-                <img src="../images/product2.jpg" alt="Producto 2, zapatillas" class="card-img">
-                <div class="card-container">
-                    <h2 class="card-title">Product #2</h2>
-                    <p class="card-paragraph">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Perspiciatis odit ducimus reiciendis ipsum temporibus impedit neque eum error deserunt? Magnam.</p>
-                    <a href="" class="card-button">Agregar al carrito.</a>
-                </div>
-            </div>
-     
-            <div class="card">
-                <img src="../images/product3.jpg" alt="Producto 3, remera" class="card-img">
-                <div class="card-container">
-                    <h2 class="card-title">Product #3</h2>
-                    <p class="card-paragraph">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Perspiciatis odit ducimus reiciendis ipsum temporibus impedit neque eum error deserunt? Magnam.</p>
-                    <a href="" class="card-button">Agregar al carrito.</a>
-                </div>
-            </div>
-
-            <div class="card">
-                <img src="../images/product4.jpg" alt="Producto 4, campera" class="card-img">
-                <div class="card-container">
-                    <h2 class="card-title">Product #4</h2>
-                    <p class="card-paragraph">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Perspiciatis odit ducimus reiciendis ipsum temporibus impedit neque eum error deserunt? Magnam.</p>
-                    <a href="" class="card-button">Agregar al carrito.</a>
-                </div>
-            </div>
-        </div>
-
-
-    </main>
-    
--->   
     <main>
         <div class="general-container-productos">
             <div class="productos-container"></div>
@@ -156,6 +100,7 @@
         </div>
     </footer>
 
+    <script src="../script.js"></script>
     <script src="../script/productos.js"></script>
 </body>
 </html>

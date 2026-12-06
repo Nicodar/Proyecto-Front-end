@@ -1,6 +1,6 @@
-/* GENERALIDADES*/
+/* GENERALIDADES */
 
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -8,9 +8,176 @@
 }
 
 
-/*ENCABEZADO DE LA PAGINA */
+/* ENCABEZADO DE LA PAGINA */
 
-/*version desktop*/
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2rem;
+    background-color: black;
+}
+
+header img {
+    max-width: 100%;
+    display: block;
+    flex-shrink: 0;
+}
+
+.nav-list {
+    list-style-type: none;
+    display: flex;
+    gap: 1rem;
+}
+
+.nav-list li a {
+    text-decoration: none;
+    color: white;
+}
+
+.abrir-menu,
+.cerrar-menu {
+    display: none;
+}
+
+
+/* MENU HAMBURGUESA */
+
+@media screen and (max-width: 768px) {
+
+    .abrir-menu,
+    .cerrar-menu {
+        display: block;
+        border: 0;
+        font-size: 1.25rem;
+        background-color: transparent;
+        cursor: pointer;
+    }
+
+    .abrir-menu {
+        color: #ececec;
+    }
+
+    .cerrar-menu {
+        color: #ececec;
+    }
+
+    .nav {
+        opacity: 0;
+        visibility: hidden;
+        display: flex;
+        flex-direction: column;
+        align-items: end;
+        gap: 1rem;
+        position: fixed;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        background-color: #1c1c1c;
+        padding: 2rem;
+        box-shadow: 0 0 0 100vmax rgba(0, 0, 0, .5);
+        z-index: 100;
+        transition: opacity 0.3s, visibility 0.3s;
+    }
+
+    .nav.visible {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    .nav-list {
+        flex-direction: column;
+        align-items: end;
+    }
+
+    .nav-list li a {
+        color: #ececec;
+    }
+}
+
+
+/*ENCABEZADO DE LA PAGINA */
+/*
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2rem;
+    background-color: black;
+}
+
+.logo {
+    max-width: 5rem;
+}
+
+.nav-list {
+    list-style-type: none;
+    display: flex;
+    gap: 1rem;
+}
+
+.nav-list li a {
+    text-decoration: none;
+    color: white;
+}
+
+.abrir-menu,
+.cerrar-menu {
+    display: none;
+}
+
+@media screen and (max-width: 768px) {
+    .abrir-menu,
+    .cerrar-menu {
+        display: block;
+        border: 0;
+        font-size: 1.25rem;
+        background-color: transparent;
+        cursor: pointer;
+    }
+
+    .abrir-menu {
+        color: #ececec;
+    }
+
+    .cerrar-menu {
+        color: #ececec;
+    }
+
+    .nav {
+        opacity: 0;
+        visibility: hidden;
+        display: flex;
+        flex-direction: column;
+        align-items: end;
+        gap: 1rem;
+        position: absolute;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        background-color: #1c1c1c;
+        padding: 2rem;
+        box-shadow: 0 0 0 100vmax rgba(0, 0, 0, .5);
+    }
+
+    .nav.visible {
+        opacity: 1;
+        visibility: visible;
+    }
+    
+    .nav-list {
+        flex-direction: column;
+        align-items: end;
+    }
+
+    .nav-list li a {
+        color: #ecececec;
+    }
+}
+
+*/
+
+/*
 
 .header-desktop{
     background-color: black;
@@ -44,12 +211,14 @@
 
 
 
-/* Por defecto, mostramos el header de escritorio */
+
+
+
 .header-mobile {
     display: none;
 }
 
-/* version mobile */
+
 @media (max-width: 768px) {
     .header-desktop {
         display: none;
@@ -72,19 +241,19 @@
         font-weight: bold;
     }
 
-    /* Ocultamos el checkbox */
+
     #menu-toggle {
         display: none;
     }
 
-    /* Icono hamburguesa */
+
     .menu-icon {
         font-size: 28px;
         cursor: pointer;
         color: white;
     }
 
-    /* Menú cerrado por defecto */
+    
     .mobile-nav {
         display: none;
         flex-direction: column;
@@ -99,12 +268,13 @@
         padding: 8px 0;
     }
 
-    /* Al marcar el checkbox, mostramos el menú */
     #menu-toggle:checked ~ .mobile-nav {
         display: flex;
     }
 }
 
+
+*/
 
 /*SECCION HERO */
 
