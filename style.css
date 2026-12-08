@@ -254,7 +254,8 @@ footer ul {
 
 /* Títulos de las secciones */
 
-.info-contacto .titulo-footer,
+.info-contacto li:first-child,
+/*.info-contacto .titulo-footer,*/
 .info-prod li:first-child,
 .info-ayuda li:first-child,
 .info-cuenta li:first-child,
@@ -265,10 +266,9 @@ footer ul {
 
 /* Texto de contacto */
 
-.info-contacto li:not(.titulo-footer) {
+.info-contacto li:not(:first-child) {
     color: rgb(199, 178, 178);
-    font-size: inherit;
-    margin-bottom: 6px;
+    /*margin-bottom: 6px;*/
 }
 
 /* Redes sociales */

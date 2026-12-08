@@ -39,49 +39,87 @@
     </header>
 
     <main>
+        <div class="contacto-contenedor">
 
-        <section class="formulario">
-            <div class="contactForm">
-                <div class="form">
-                    <div class="texto">
-                        <h2>¡Contactate con nosotros!</h2>
+            <section class="formulario">
+                <div class="contactForm">
+                    <div class="form">
+                        <div class="texto">
+                            <h2>TU OPINION NOS INTERESA</h2>
+                            <h4>Dejanos un mensaje</h4>
+                        </div>
+
+                        <form action="https://formspree.io/f/xljgwzdz" method="POST">
+
+                            <div class="inputBox">
+                                <label for="nombre">Nombre:</label>
+                                <input type="text" id="nombre" name="nombre" required>
+                            </div>
+
+                            <div class="inputBox">
+                                <label for="email">Correo electrónico:</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+
+                            <div class="inputBox">
+                                <label for="tel">Telefono:</label>
+                                <input type="tel" name="tel" id="tel">
+                            </div>
+
+                            <div class="inputBox">
+                                <label for="mensaje">Mensaje:</label>
+                                <textarea id="mensaje" name="mensaje" rows="4" cols="50" required></textarea>
+                            </div>
+
+                            <button type="submit">Enviar</button>
+                        </form>
                     </div>
+                </div>
+            </section>
 
-                    <form action="https://formspree.io/f/xljgwzdz" method="POST">
 
-                        <div class="inputBox">
-                            <label for="nombre">Nombre:</label>
-                            <input type="text" id="nombre" name="nombre" required>
-                        </div>
-                        
-                        <div class="inputBox">
-                            <label for="email">Correo electrónico:</label>
-                            <input type="email" id="email" name="email" required>
-                        </div>
-                        
-                        <div class="inputBox">
-                            <label for="tel">Telefono:</label>
-                            <input type="tel" name="tel" id="tel">
-                        </div>
-                            
-                        <div class="inputBox">
-                            <label for="mensaje">Mensaje:</label>
-                            <textarea id="mensaje" name="mensaje" rows="4" cols="50" required></textarea>
-                        </div>
-        
-            
-                        <button type="submit">Enviar</button>
+            <section class="informacion-contacto">
+                <h4>Utiliza nuestros canales de atencion al cliente</h4>
 
-                    </form>
+                <div class="info-card">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <div class="info-content">
+                        <h3 class="atencion-nombre">Sede Central</h3>
+                        <p class="atencion-texto">Calle Falsa 123, CABA, Argentina.</p>
+                    </div>
                 </div>
 
-            </div>
-            
-            
-        </section>
+                <div class="info-card">
+                    <i class="fa-regular fa-clock"></i>
+                    <div class="info-content">
+                        <h3 class="atencion-nombre">Horario de Atencion</h3>
+                        <p class="atencion-texto">Lunes a sábados de 9:00 a 18:00hs</p>
+                    </div>
+                </div>
 
+                <div class="info-card">
+                    <i class="fa-solid fa-phone"></i>
+                    <div class="info-content">
+                        <h3 class="atencion-nombre">Atención Telefonica</h3>
+                        <p class="atencion-texto">+541144344434</p>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <i class="fa-regular fa-envelope"></i>
+                    <div class="info-content">
+                        <h3 class="atencion-nombre">Correo Electrónico</h3>
+                        <p class="atencion-texto">contacto@npstore.com</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="mapa">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4020.878481003717!2d-58.3810703376647!3d-34.58170632747634!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bccb1fa6732c4b%3A0xe0081a9aaee2c67b!2sMinisterio%20de%20Educaci%C3%B3n%20de%20la%20Ciudad%20de%20Buenos%20Aires!5e0!3m2!1ses-419!2sar!4v1796762737832!5m2!1ses-419!2sar"allowfullscreenloading="lazy"referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </section>
+
+        </div>
     </main>
-
 
     
     <footer>
@@ -89,10 +127,10 @@
 
             <section class="info-contacto">
                 <ul>
-                    <li class="titulo-footer">CONTACTO</li>
-                    <li><p>Nos encontramos en Calle Falsa 123, Bs As.</p></li>
-                    <li>Lunes a sábados de 9:00 a 18:00hs</li>
-                    <li>O escribinos al +541144344434</li>
+                    <li>CONTACTO</li>
+                    <li>Calle Falsa 123, CABA.</li>
+                    <li>Lun - Sab: 9:00 a 18:00hs</li>
+                    <li>+541144344434</li>
                 </ul>
 
                 <div class="redes-sociales">

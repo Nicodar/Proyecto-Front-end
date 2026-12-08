@@ -1,3 +1,7 @@
+/*
+body {
+    background-color: #f8faf9;
+}
 
 .formulario {
     background-color: #f8faf9;
@@ -25,11 +29,17 @@
     color: #333;
     font-size: 1.8rem;
 }
+.texto h4 {
+    text-align: center;
+    margin-bottom: 10px;
+    color: #333;
+    font-size: 1.1rem;
+}
 
 .inputBox {
     margin-bottom: 20px;
     display: flex;
-    flex-direction: column; /* Pone la etiqueta arriba y el input abajo */
+    flex-direction: column; 
     gap: 8px;
 }
 
@@ -77,4 +87,228 @@
 
 .contactForm button[type="submit"]:hover {
     background-color: #a30216; 
+}
+
+.info-card {
+    background-color: #fff;
+    text-align: left;
+    display: flex;             
+    align-items: center;       
+    gap: 15px;                 
+}
+
+.reseña-content {
+    display: flex;
+    flex-direction: column;    
+    gap: 5px;                  
+}
+
+.atencion-nombre {
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin: 0;
+}
+
+.atencion-texto {
+    font-size: 0.95rem;
+    margin: 0;
+    line-height: 1.4;
+}
+
+
+
+
+.mapa{
+    background-color: #f8faf9;
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+iframe {
+    border-radius: 20px;
+    box-shadow: 0 0 3px;
+    border: 1px solid #a4b3a6;
+}
+
+*/
+
+
+body {
+    background-color: #f8faf9;
+}
+
+/* DISTRIBUCION GENERAL */
+
+.contacto-contenedor {
+    max-width: 1100px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 60px 20px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+/* FORMULARIO */
+
+.formulario {
+    padding: 0;
+    display: flex;
+}
+
+.contactForm {
+    background: #ffffff;
+    width: 100%;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    border: 1px solid #a4b3a6;
+}
+
+.texto h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #333;
+    font-size: 1.8rem;
+}
+
+.texto h4 {
+    text-align: center;
+    margin-bottom: 10px;
+    color: #333;
+    font-size: 1.1rem;
+}
+
+.inputBox {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.inputBox label {
+    font-weight: 600;
+    color: #444;
+    font-size: 0.95rem;
+}
+
+.inputBox input,
+.inputBox textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-family: inherit;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.inputBox input:focus,
+.inputBox textarea:focus {
+    border-color: #cc021c;
+}
+
+.contactForm button[type="submit"] {
+    display: block;
+    width: 100%;
+    background-color: #cc021c;
+    color: white;
+    border: none;
+    padding: 14px;
+    font-size: 1rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-radius: 2em;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background-color 0.3s ease;
+}
+
+.contactForm button[type="submit"]:hover {
+    background-color: #a30216;
+}
+
+/* INFORMACION DE CONTACTO */
+
+.informacion-contacto {
+    background-color: #fff;
+    border: 1px solid #a4b3a6;
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.informacion-contacto > h4 {
+    text-align: center;
+    color: #333;
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+.info-card {
+    text-align: left;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.info-card > i {
+    font-size: 1.5rem;
+    color: #cc021c;
+}
+
+.info-content {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.atencion-nombre {
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin: 0;
+}
+
+.atencion-texto {
+    font-size: 0.95rem;
+    margin: 0;
+    line-height: 1.4;
+}
+
+/* MAPA */
+
+.mapa {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: center;
+}
+
+.mapa iframe {
+    width: 100%;
+    height: 450px;
+    border-radius: 20px;
+    box-shadow: 0 0 3px;
+    border: 1px solid #a4b3a6;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .contacto-contenedor {
+        grid-template-columns: 1fr;
+        padding: 30px 15px;
+    }
+
+    .mapa {
+        grid-column: auto;
+    }
+
+    .contactForm,
+    .informacion-contacto {
+        padding: 25px;
+    }
 }
